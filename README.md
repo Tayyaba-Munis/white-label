@@ -98,7 +98,7 @@ Demo tenants and their domains:
 | Acme    | `acme.platform.test`, `acme-crm.test`, `acme.localhost`            | red / amber       |
 | Globex  | `globex.platform.test`, `globex-hub.test`, `globex.localhost`      | green / blue      |
 
-Try a CSV import with the template from **Imports → Download template**.
+Try a CSV import with the template from **CSV imports → Download template**.
 
 ## Tests and code style
 
